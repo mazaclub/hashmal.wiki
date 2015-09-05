@@ -14,3 +14,7 @@ area provides a log of script operations with context about them.
 Clicking "Step" will advance the script execution by one operation. Clicking "Reset" will reset the
 steps that have been executed. Clicking "Evaluate" will execute the entire script at once, logging
 the results as if the "Step" button had been clicked for each operation.
+
+## Images
+
+![Stack View demonstration](http://i.imgur.com/LgbSZOM.png)

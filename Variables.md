@@ -20,3 +20,7 @@ The rule about quotation marks also works for variables. If the variable "def" h
 `$def`
 
 `"Hello World"`
+
+## Images
+
+![Variable substitution](http://i.imgur.com/zLY1bwa.png)

@@ -3,4 +3,5 @@
   * [[Address Encoder|Address-Encoder]]
   * [[Script Generator|Script-Generator]]
   * [[Stack Evaluator|Stack-Evaluator]]
+  * [[Transaction Deserializer|Transaction-Deserializer]]
   * [[Variables|Variables]]

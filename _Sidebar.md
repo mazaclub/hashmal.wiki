@@ -3,6 +3,6 @@
   * [[Address Encoder|Address-Encoder]]
   * [[Script Generator|Script-Generator]]
   * [[Stack Evaluator|Stack-Evaluator]]
-  * [[Transaction Deserializer|Transaction-Deserializer]]
+  * [[Transaction Analyzer|Transaction-Analyzer]]
   * [[Variables|Variables]]
 * [[Example Scripts|Example-Scripts]]

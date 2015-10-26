@@ -4,5 +4,6 @@
   * [[Script Generator|Script-Generator]]
   * [[Stack Evaluator|Stack-Evaluator]]
   * [[Transaction Analyzer|Transaction-Analyzer]]
+  * [[Transaction Builder|Transaction-Builder]]
   * [[Variables|Variables]]
 * [[Example Scripts|Example-Scripts]]

@@ -15,5 +15,4 @@ Essentially, Hashmal has these goals:
 
 ## To-Do
 
-- Ability to download transactions by TxID.
 - User-creatable script templates for Script Generator.

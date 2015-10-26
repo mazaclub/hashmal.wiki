@@ -8,4 +8,5 @@
   * [[Transaction Analyzer|Transaction-Analyzer]]
   * [[Transaction Builder|Transaction-Builder]]
   * [[Variables|Variables]]
+  * [[Wallet RPC|Wallet-RPC]]
 * [[Example Scripts|Example-Scripts]]

@@ -1,6 +1,7 @@
 * Tools
   * [[Script Editor|Script-Editor]]
   * [[Address Encoder|Address-Encoder]]
+  * [[Blockchain|Blockchain]]
   * [[Script Generator|Script-Generator]]
   * [[Stack Evaluator|Stack-Evaluator]]
   * [[Transaction Analyzer|Transaction-Analyzer]]
